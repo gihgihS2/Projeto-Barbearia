@@ -12,6 +12,4 @@ COPY --from=build /app/target/*.jar app.jar
 
 EXPOSE 8080
 
-RUN useradd -m appuser
-USER appuser
 ENTRYPOINT ["java", "-Xmx200m", "-XX:MaxMetaspaceSize=96m", "-XX:+UseSerialGC", "-jar", "app.jar"]

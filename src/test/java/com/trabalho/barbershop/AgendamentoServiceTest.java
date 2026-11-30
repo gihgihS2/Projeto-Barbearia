@@ -24,6 +24,7 @@ import com.trabalho.barbershop.services.exceptions.DatabaseException;
 
 @ExtendWith(MockitoExtension.class)
 class AgendamentoServiceTest {
+    private static final String password = "admin123";
 
     @Mock
     private AgendamentoRepository agendamentoRepository;
